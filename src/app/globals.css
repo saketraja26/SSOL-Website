@@ -1,8 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FDF8F6;
+  --foreground: #2D3436;
 }
 
 @theme inline {
@@ -14,13 +15,79 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #FDF8F6;
+    --foreground: #2D3436;
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Montserrat', Arial, Helvetica, sans-serif;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8F4F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #C4161C, #A01318);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #A01318, #C4161C);
+}
+
+/* Selection colors */
+::selection {
+  background: rgba(196, 22, 28, 0.2);
+  color: #2D3436;
+}
+
+/* Responsive tree scaling - maintaining 50% visible, 50% cut off */
+@media (max-width: 1280px) {
+  .tree-container {
+    right: -50% !important;
+    transform: translateY(12%) !important;
+    width: 200% !important;
+    height: 200% !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .tree-container {
+    right: -50% !important;
+    transform: translateY(10%) !important;
+    width: 200% !important;
+    height: 200% !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .tree-container {
+    right: -50% !important;
+    transform: translateY(8%) !important;
+    width: 200% !important;
+    height: 200% !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .tree-container {
+    right: -50% !important;
+    transform: translateY(5%) !important;
+    width: 200% !important;
+    height: 200% !important;
+  }
 }

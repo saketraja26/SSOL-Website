@@ -1,36 +1,133 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SSOL India Landing Page
 
-## Getting Started
+A high-end, responsive landing page for SSOL India - a waste management and lubricant company built with Next.js 14, Tailwind CSS, and Framer Motion.
 
-First, run the development server:
+## 🎨 Design Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### Visual Theme & Branding
+- **Color Palette**: Deep Red (#8B0000) and Royal Purple (#663399) with Golden accents (#FFD700)
+- **Typography**: Montserrat font family for a modern, industrial feel
+- **Gradients**: Vibrant Red-to-Purple gradients across sections and buttons
+
+### Key Visual Elements
+- **Golden Tree Hero**: Stroke-only SVG with line-drawing animation effect
+- **Glassmorphism Navigation**: Transparent header that transitions to solid on scroll
+- **Heat Map Aesthetics**: Glowing red borders and effects in the incineration section
+- **Circular Economy Diagram**: Animated process flow visualization
+
+## 🚀 Technical Stack
+
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: Tailwind CSS with custom configurations
+- **Animations**: Framer Motion for smooth interactions
+- **Icons**: Lucide React
+- **TypeScript**: Full type safety
+
+## 📱 Responsive Design
+
+- Mobile-first approach
+- Adaptive golden tree scaling
+- Responsive navigation with mobile menu
+- Optimized layouts for all screen sizes
+
+## 🏗️ Project Structure
+
+```
+src/
+├── app/
+│   ├── globals.css          # Global styles and font imports
+│   ├── layout.tsx           # Root layout with metadata
+│   └── page.tsx             # Main page component
+└── components/
+    ├── Navigation.tsx       # Glassmorphism header
+    ├── HeroSection.tsx      # Hero with golden tree
+    ├── GoldenTree.tsx       # Animated SVG tree component
+    ├── IncinerationSection.tsx  # Heat map styled section
+    ├── ProductGrid.tsx      # 4-column product showcase
+    └── EnvironmentalSection.tsx # Circular economy visualization
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎯 Core Sections
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Hero Section**: Golden tree animation with company tagline
+2. **Incineration Feature**: RSPCB-authorized waste treatment showcase
+3. **Product Grid**: Industrial lubricants (Hydraulic, Gear, Cutting Oils)
+4. **Environmental Impact**: Used oil re-refining circular economy
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Getting Started
 
-## Learn More
+### Prerequisites
+- Node.js 18+ 
+- npm or yarn
 
-To learn more about Next.js, take a look at the following resources:
+### Installation
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Clone the repository
+```bash
+git clone <repository-url>
+cd ssol-india-landing
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+2. Install dependencies
+```bash
+npm install
+```
 
-## Deploy on Vercel
+3. Run the development server
+```bash
+npm run dev
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Build for Production
+
+```bash
+npm run build
+npm start
+```
+
+## 🎨 Customization
+
+### Colors
+Update the color palette in `tailwind.config.ts`:
+```typescript
+colors: {
+  'deep-red': '#8B0000',
+  'royal-purple': '#663399',
+  'golden': '#FFD700',
+  'golden-stroke': '#FFA500',
+}
+```
+
+### Animations
+Modify animation timings in the Tailwind config:
+```typescript
+animation: {
+  'draw-tree': 'drawTree 3s ease-in-out forwards',
+  'glow-pulse': 'glowPulse 2s ease-in-out infinite alternate',
+}
+```
+
+### Content
+Update company information in the respective component files:
+- Hero tagline in `HeroSection.tsx`
+- Product details in `ProductGrid.tsx`
+- Process steps in `IncinerationSection.tsx`
+
+## 🌟 Key Features
+
+- **Smooth Animations**: Framer Motion powered interactions
+- **Performance Optimized**: Next.js 14 with Turbopack
+- **SEO Ready**: Proper metadata and semantic HTML
+- **Accessibility**: WCAG compliant components
+- **Custom Scrollbar**: Branded scrollbar design
+- **Mobile Optimized**: Touch-friendly interactions
+
+## 📄 License
+
+This project is proprietary and confidential.
+
+## 🤝 Contributing
+
+This is a client project. Please contact the development team for any modifications or enhancements.
